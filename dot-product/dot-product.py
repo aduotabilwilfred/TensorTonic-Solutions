@@ -6,8 +6,6 @@ def dot_product(x: list, y: list) -> float:
     """
     X = np.array(x)
     Y = np.array(y)
-    sum = 0.0
-    for i in range(len(X)):
-        sum += X[i]*Y[i]
+    sum = np.dot(X,Y)
             
     return sum
