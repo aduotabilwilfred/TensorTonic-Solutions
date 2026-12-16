@@ -4,6 +4,6 @@ def gradient_descent_quadratic(a: float, b: float, c: float, x0: float, lr: floa
     """
     x = x0
     for step in range(steps):
-        df_x = 2*a*x + 1*b
+        
         x = x - lr*(2*a*x + 1*b)    
     return x 
